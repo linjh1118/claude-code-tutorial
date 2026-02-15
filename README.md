@@ -103,6 +103,44 @@ claude-code-tutorial/
 - [Skills Guide](https://code.claude.com/docs/en/skills)
 - [Anthropic Discord](https://www.anthropic.com/discord)
 
+## 📅 学习时间线 (2.17 - 3.2)
+
+本教程与 [openclaw-tutorial](https://github.com/linjh1118/openclaw-tutorial) **并行学习**。
+
+### Week 1：基础篇 (2.17 - 2.23)
+
+| 日期 | Claude Code 任务 | 交付物 |
+|-----|------------------|--------|
+| 2/17 (一) | Day1: 环境搭建 | 安装成功截图 |
+| 2/18 (二) | Day2: 基础命令 | 用 Claude 探索项目截图 |
+| 2/19 (三) | Day3: 文件编辑与 Git | `claude commit` 记录 |
+| 2/20 (四) | Day4: CLAUDE.md | 提交 CLAUDE.md 文件 |
+| 2/21 (五) | Day5: 验证与调试 | Bug 修复记录 |
+| 2/22 (六) | Day6: 探索优先工作流 | 四阶段流程记录 |
+| 2/23 (日) | **Day7: 周末项目** | **🎯 Week1 项目提交** |
+
+### Week 2：进阶篇 (2.24 - 3.2)
+
+| 日期 | Claude Code 任务 | 交付物 |
+|-----|------------------|--------|
+| 2/24 (一) | Day8: Skills 系统 | 创建 2 个 Skills |
+| 2/25 (二) | Day9: Skills 高级 | 带参数的 Skill |
+| 2/26 (三) | Day10: SubAgents | SubAgent 配置 |
+| 2/27 (四) | Day11: Hooks | Hooks 配置 |
+| 2/28 (五) | Day12: 最佳实践 | 学习笔记 |
+| 3/1 (六) | Day13: MCP 集成 | gh CLI 截图 |
+| 3/2 (日) | **Day14: 最终项目** | **🎯 最终项目 + 总结报告** |
+
+### 🎯 关键里程碑
+
+```
+2/17          2/23              3/2
+ │             │                 │
+ ▼             ▼                 ▼
+开始学习     Week1 项目        最终项目
+(并行)        提交             + 总结报告
+```
+
 ## 📝 前置要求
 
 - 终端基础操作能力
